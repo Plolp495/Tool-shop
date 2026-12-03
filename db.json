@@ -1,0 +1,86 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "abc@gmail.com",
+      "password_hash": "$2a$10$GNzFH5fw67yuiMv/NrwemeWn680BJWHjMUSmIQ4VIDD2BRzwXzBJa",
+      "name": "abc",
+      "created_at": "2026-12-03T15:52:50.815Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Дрель ударная 750 Вт",
+      "description": "Мощная дрель для бетона и дерева",
+      "price": 4590,
+      "image_url": "https://picsum.photos/seed/drill/400/300",
+      "stock": 15
+    },
+    {
+      "id": 2,
+      "name": "Набор отверток 32 шт",
+      "description": "Хром-ванадиевая сталь, магнитные наконечники",
+      "price": 1290,
+      "image_url": "https://picsum.photos/seed/screw/400/300",
+      "stock": 40
+    },
+    {
+      "id": 3,
+      "name": "Молоток 500 г",
+      "description": "Фибергласовая рукоятка, антивибрационная",
+      "price": 690,
+      "image_url": "https://picsum.photos/seed/hammer/400/300",
+      "stock": 25
+    },
+    {
+      "id": 4,
+      "name": "Шуруповерт аккумуляторный 18V",
+      "description": "2 аккумулятора, кейс, LED-подсветка",
+      "price": 6890,
+      "image_url": "https://picsum.photos/seed/driver/400/300",
+      "stock": 10
+    },
+    {
+      "id": 5,
+      "name": "Рулетка 5 м",
+      "description": "Автостоп, магнитный зацеп, прорезиненный корпус",
+      "price": 390,
+      "image_url": "https://picsum.photos/seed/tape/400/300",
+      "stock": 60
+    },
+    {
+      "id": 6,
+      "name": "Уровень лазерный",
+      "description": "Проецирует горизонтальную и вертикальную линии",
+      "price": 3290,
+      "image_url": "https://picsum.photos/seed/laser/400/300",
+      "stock": 8
+    },
+    {
+      "id": 7,
+      "name": "Набор ключей комбинированных 12 шт",
+      "description": "Размеры 6–22 мм, хром-ванадиевая сталь",
+      "price": 1590,
+      "image_url": "https://picsum.photos/seed/wrench/400/300",
+      "stock": 30
+    },
+    {
+      "id": 8,
+      "name": "Пила циркулярная 1400 Вт",
+      "description": "Диск 185 мм, регулировка глубины и угла",
+      "price": 5790,
+      "image_url": "https://picsum.photos/seed/saw/400/300",
+      "stock": 6
+    }
+  ],
+  "cart_items": [],
+  "orders": [],
+  "order_items": [],
+  "counters": {
+    "users": 1,
+    "cart_items": 0,
+    "orders": 0,
+    "order_items": 0
+  }
+}
